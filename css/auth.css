@@ -1,0 +1,36 @@
+/* ================= Auth pages (login / signup) ================= */
+.auth-wrap{
+  min-height:calc(100vh - 76px);
+  display:flex; align-items:center;
+  background:var(--bg-alt);
+  padding:3rem 0;
+}
+.auth-card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:var(--radius-lg);
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  max-width:960px; margin:0 auto;
+}
+.auth-side{
+  background:linear-gradient(160deg, var(--basil), #1c3327);
+  color:#fff; padding:3rem 2.2rem;
+  display:flex; flex-direction:column; justify-content:center;
+  position:relative;
+}
+.auth-side .bi{font-size:2.6rem; color:var(--saffron);}
+.auth-side h2{color:#fff; margin-top:1rem;}
+.auth-side p{color:rgba(255,255,255,.8);}
+.auth-side ul{list-style:none; padding:0; margin-top:1.5rem;}
+.auth-side ul li{display:flex; gap:.6rem; align-items:flex-start; margin-bottom:.7rem; color:rgba(255,255,255,.9);}
+.auth-side ul li .bi{font-size:1rem; color:var(--saffron); margin-top:.15rem;}
+.auth-form{padding:3rem 2.4rem;}
+.auth-form h3{margin-bottom:.3rem;}
+.auth-form .sub{color:var(--ink-soft); margin-bottom:1.6rem;}
+.pw-toggle{cursor:pointer; border:1px solid var(--border); background:var(--card);}
+.strength-bar{height:5px; border-radius:99px; background:var(--border); overflow:hidden; margin-top:.4rem;}
+.strength-bar span{display:block; height:100%; width:0%; background:var(--paprika); transition:width .25s ease, background .25s ease;}
+.invalid-feedback{font-size:.82rem;}
+.auth-divider{display:flex; align-items:center; gap:.8rem; color:var(--ink-soft); margin:1.4rem 0; font-size:.85rem;}
+.auth-divider::before,.auth-divider::after{content:""; flex:1; height:1px; background:var(--border);}

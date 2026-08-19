@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us · FoodieRecipe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link href="css/responsive.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-food">
+  <div class="container">
+    <a class="navbar-brand brand-mark" href="index.html"><i class="bi bi-egg-fried"></i>FoodieRecipe</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <i class="bi bi-list fs-2"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html" data-page="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="recipes.html" data-page="recipes.html">Recipes</a></li>
+        <li class="nav-item"><a class="nav-link" href="favorites.html" data-page="favorites.html">Favorites</a></li>
+        <li class="nav-item"><a class="nav-link" href="add-recipe.html" data-page="add-recipe.html">Add Recipe</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html" data-page="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html" data-page="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2">
+        <button class="theme-toggle-btn" title="Toggle dark mode"><i class="bi bi-moon-stars-fill"></i></button>
+        <div id="navAuthArea"></div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" style="padding:3.5rem 0;">
+  <div class="container text-center">
+    <div class="eyebrow mb-2">Our story</div>
+    <h1>Cooking is better shared</h1>
+    <p class="lead mx-auto">FoodieRecipe started as a weekend project between a few home cooks tired of losing great recipes in messy notebooks and screenshots. Now it's a home for anyone who loves to cook.</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-6">
+        <img src="https://picsum.photos/seed/aboutkitchen/800/600" class="img-fluid rounded-4 shadow" alt="A warm home kitchen">
+      </div>
+      <div class="col-lg-6">
+        <h2 class="mb-3">Our Mission</h2>
+        <p class="muted">We believe good recipes should be easy to find, easy to follow, and easy to make your own. FoodieRecipe brings together community favorites, a growing database of dishes, and simple tools to save and organize the recipes that matter to you.</p>
+        <p class="muted">No accounts required to browse, no clutter, no fifteen-paragraph life stories before you get to the ingredient list — just recipes worth cooking.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section bg-alt">
+  <div class="container">
+    <div class="section-head text-center">
+      <div class="eyebrow">What we stand for</div>
+      <h2>Our Values</h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="feature-item"><div class="icon"><i class="bi bi-hand-thumbs-up"></i></div><div><h5>Community First</h5><p class="muted mb-0">Every recipe can be rated and reviewed by real home cooks — no fake five-star noise.</p></div></div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-item"><div class="icon"><i class="bi bi-shield-check"></i></div><div><h5>Your Data, Your Browser</h5><p class="muted mb-0">This demo keeps everything local — no server, no tracking, nothing leaves your device.</p></div></div>
+      </div>
+      <div class="col-md-4">
+        <div class="feature-item"><div class="icon"><i class="bi bi-emoji-smile"></i></div><div><h5>Made for Real Kitchens</h5><p class="muted mb-0">Clear steps, honest cook times, and difficulty ratings that don't sugarcoat the truth.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <h2>Ready to start cooking?</h2>
+      <p class="mb-4" style="opacity:.9;">Browse hundreds of recipes or add your own family favorites.</p>
+      <a href="recipes.html" class="btn btn-saffron-ghost" style="border-color:#fff;color:#fff;">Explore Recipes</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container text-center">
+    <p class="small mb-0">© <span id="footerYear"></span> FoodieRecipe. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

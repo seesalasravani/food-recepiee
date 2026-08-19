@@ -1,0 +1,26 @@
+/* ================= Responsive overrides ================= */
+
+@media (max-width: 991.98px){
+  .filters-panel{position:static; margin-bottom:1.5rem;}
+  .auth-side{display:none;}
+  .hero-plate{max-width:280px; margin-top:2rem;}
+}
+
+@media (max-width: 767.98px){
+  .hero{padding:3rem 0 3.2rem; text-align:center;}
+  .hero p.lead{margin-left:auto; margin-right:auto;}
+  .hero-search{margin:0 auto;}
+  .section{padding:2.8rem 0;}
+  .cta-band{padding:2rem 1.2rem;}
+  .newsletter-form{flex-direction:column;}
+  .auth-form{padding:2rem 1.4rem;}
+  .detail-meta-row{gap:.5rem;}
+  .navbar-food .navbar-nav{gap:.2rem; padding-top:.5rem;}
+}
+
+@media (max-width: 575.98px){
+  .hero h1{font-size:2rem;}
+  .recipe-card h3{font-size:1rem;}
+  .profile-avatar{width:76px; height:76px; font-size:1.7rem;}
+  .cta-band h2{font-size:1.5rem;}
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile · FoodieRecipe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link href="css/recipes.css" rel="stylesheet">
+<link href="css/responsive.css" rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-food">
+  <div class="container">
+    <a class="navbar-brand brand-mark" href="index.html"><i class="bi bi-egg-fried"></i>FoodieRecipe</a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <i class="bi bi-list fs-2"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html" data-page="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="recipes.html" data-page="recipes.html">Recipes</a></li>
+        <li class="nav-item"><a class="nav-link" href="favorites.html" data-page="favorites.html">Favorites</a></li>
+        <li class="nav-item"><a class="nav-link" href="add-recipe.html" data-page="add-recipe.html">Add Recipe</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html" data-page="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html" data-page="contact.html">Contact</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-2">
+        <button class="theme-toggle-btn" title="Toggle dark mode"><i class="bi bi-moon-stars-fill"></i></button>
+        <div id="navAuthArea"></div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="container py-5" id="profileWrap">
+  <div class="row g-4 align-items-center mb-4">
+    <div class="col-auto">
+      <div class="profile-avatar" id="profileInitial">U</div>
+    </div>
+    <div class="col">
+      <h1 class="display-font h3 mb-1" id="profileName">—</h1>
+      <p class="muted mb-1" id="profileEmail">—</p>
+      <p class="mb-2" id="profileBio">—</p>
+      <div class="d-flex gap-2 flex-wrap">
+        <button class="btn btn-outline-basil btn-sm" data-bs-toggle="modal" data-bs-target="#editProfileModal"><i class="bi bi-pencil me-1"></i>Edit Profile</button>
+        <button class="btn btn-saffron-ghost btn-sm" id="profileLogoutBtn"><i class="bi bi-box-arrow-right me-1"></i>Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="row g-3 mb-5">
+    <div class="col-4"><div class="stat-box"><div class="num" id="statFavorites">0</div><div class="small muted">Favorites</div></div></div>
+    <div class="col-4"><div class="stat-box"><div class="num" id="statRecipes">0</div><div class="small muted">Recipes Added</div></div></div>
+    <div class="col-4"><div class="stat-box"><div class="num" id="statJoined">—</div><div class="small muted">Member Since</div></div></div>
+  </div>
+
+  <ul class="nav nav-pills profile-tabs gap-2 mb-4" role="tablist">
+    <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#favTab" type="button">My Favorites</button></li>
+    <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#myRecipesTab" type="button">My Recipes</button></li>
+  </ul>
+
+  <div class="tab-content">
+    <div class="tab-pane fade show active" id="favTab">
+      <div class="row g-4" id="profileFavGrid"></div>
+    </div>
+    <div class="tab-pane fade" id="myRecipesTab">
+      <div class="row g-4" id="profileMyRecipesGrid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Edit Profile Modal -->
+<div class="modal fade" id="editProfileModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <form id="editProfileForm">
+        <div class="modal-header">
+          <h5 class="modal-title">Edit Profile</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label class="form-label" for="editName">Full Name</label>
+            <input type="text" class="form-control" id="editName" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="editBio">Short Bio</label>
+            <textarea class="form-control" id="editBio" rows="3" placeholder="Tell other cooks about yourself…"></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline-basil" data-bs-dismiss="modal">Cancel</button>
+          <button type="submit" class="btn btn-basil">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container text-center">
+    <p class="small mb-0">© <span id="footerYear"></span> FoodieRecipe. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+<script src="js/recipes.js"></script>
+<script src="js/profile.js"></script>
+</body>
+</html>
